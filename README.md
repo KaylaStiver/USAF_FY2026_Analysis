@@ -10,7 +10,7 @@ Using fiscal year 2026 data, conclusions from USAF public spending records are e
 * **Takeaway 2:** Approximately **57.7% (\$303.6B)** of the yearly budget was obligated in July and August.
 * **Takeaway 3:** High-risk contracts accounted for the largest share of spending despite representing only **~11%** of FY2026 awards.
 
-![Key Finding Chart](images/01_top5_contractors.png)
+![Key Finding Chart](images/01_top5_contractors.png?v=2)
 
 ---
 
